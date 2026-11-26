@@ -1,0 +1,26 @@
+Package: MixOrdNonParamTests
+Type: Package
+Title: Nonparametric Tests for Mixed Order Alternatives in One-Way ANOVA
+Version: 0.1.0
+Authors@R: person("Anonymous", "Anonymous", email = "Anonymous@gmail.com", role = c("aut", "cre"))
+Description: Implements two nonparametric permutation tests for equality of
+    location parameters against direction-mixed (partial tree order) alternatives
+    in the one-way location-shift model F_i(x) = F(x - theta_i), where F is a
+    common unknown continuous distribution function. The functions include
+    GMLR_Test (rank-based test) and
+    CDF_ChiSq_Test (test based on empirical distribution functions
+    with Hodges-Lehmann location estimates). Each function takes a list of numeric
+    vectors (groups), with the control group first, followed by the one-sided and
+    then the two-sided treatment groups, together with a significance level and
+    the number of one-sided treatment groups (l), and returns the critical value,
+    test statistic, p-value, and decision. The tests evaluate the null hypothesis
+    that all theta_i are equal against the alternative that theta_0 <= theta_p
+    for each one-sided treatment p, with theta_q unrestricted for each two-sided
+    treatment q, and at least two location parameters unequal. Random
+    permutations of the pooled sample are used to estimate critical values and
+    p-values under the null hypothesis.
+License: GPL-3
+Encoding: UTF-8
+LazyData: true
+Imports: stats
+RoxygenNote: 7.3.3
